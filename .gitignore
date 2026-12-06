@@ -1,0 +1,8 @@
+*_combined.txt
+*_combined.txt.gz
+out/
+results.csv
+output_*.txt
+__pycache__/
+results/plots/
+venv/
