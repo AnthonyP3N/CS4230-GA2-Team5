@@ -1,0 +1,60 @@
+Loaded .\twitter_combined.txt: n = 81306, edges = 1768135, P = 1
+SNAP check: 81306 nodes (SNAP 81306), 1768135 edges + 14 self-loops (SNAP 1768149) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 3359851  closeness = 0.322763
+  2. node 18581803  closeness = 0.310355
+  3. node 15846407  closeness = 0.309276
+  4. node 59804598  closeness = 0.309240
+  5. node 813286  closeness = 0.309236
+Average closeness over all 81306 nodes = 0.174386
+Timing (seconds): load 2.214, broadcast 0.086, setup 0.075, compute 2482.151, gather 0.020, write 0.042, TOTAL 2484.589
+Load balance: fastest rank 2482.151s, slowest rank 2482.151s, slowest/fastest = 1.000
+All 81306 scores written to out\output_twitter_P1.txt
+Loaded .\twitter_combined.txt: n = 81306, edges = 1768135, P = 2
+SNAP check: 81306 nodes (SNAP 81306), 1768135 edges + 14 self-loops (SNAP 1768149) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 3359851  closeness = 0.322763
+  2. node 18581803  closeness = 0.310355
+  3. node 15846407  closeness = 0.309276
+  4. node 59804598  closeness = 0.309240
+  5. node 813286  closeness = 0.309236
+Average closeness over all 81306 nodes = 0.174386
+Timing (seconds): load 2.182, broadcast 0.091, setup 0.075, compute 1879.651, gather 0.018, write 0.048, TOTAL 1882.067
+Load balance: fastest rank 1824.630s, slowest rank 1879.651s, slowest/fastest = 1.030
+All 81306 scores written to out\output_twitter_P2.txt
+Loaded .\twitter_combined.txt: n = 81306, edges = 1768135, P = 4
+SNAP check: 81306 nodes (SNAP 81306), 1768135 edges + 14 self-loops (SNAP 1768149) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 3359851  closeness = 0.322763
+  2. node 18581803  closeness = 0.310355
+  3. node 15846407  closeness = 0.309276
+  4. node 59804598  closeness = 0.309240
+  5. node 813286  closeness = 0.309236
+Average closeness over all 81306 nodes = 0.174386
+Timing (seconds): load 2.196, broadcast 0.096, setup 0.082, compute 1001.687, gather 0.017, write 0.053, TOTAL 1004.130
+Load balance: fastest rank 970.223s, slowest rank 1001.687s, slowest/fastest = 1.032
+All 81306 scores written to out\output_twitter_P4.txt
+Loaded .\twitter_combined.txt: n = 81306, edges = 1768135, P = 8
+SNAP check: 81306 nodes (SNAP 81306), 1768135 edges + 14 self-loops (SNAP 1768149) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 3359851  closeness = 0.322763
+  2. node 18581803  closeness = 0.310355
+  3. node 15846407  closeness = 0.309276
+  4. node 59804598  closeness = 0.309240
+  5. node 813286  closeness = 0.309236
+Average closeness over all 81306 nodes = 0.174386
+Timing (seconds): load 2.191, broadcast 0.111, setup 0.099, compute 624.785, gather 0.017, write 0.082, TOTAL 627.284
+Load balance: fastest rank 607.885s, slowest rank 624.785s, slowest/fastest = 1.028
+All 81306 scores written to out\output_twitter_P8.txt
+Loaded .\twitter_combined.txt: n = 81306, edges = 1768135, P = 16
+SNAP check: 81306 nodes (SNAP 81306), 1768135 edges + 14 self-loops (SNAP 1768149) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 3359851  closeness = 0.322763
+  2. node 18581803  closeness = 0.310355
+  3. node 15846407  closeness = 0.309276
+  4. node 59804598  closeness = 0.309240
+  5. node 813286  closeness = 0.309236
+Average closeness over all 81306 nodes = 0.174386
+Timing (seconds): load 2.191, broadcast 0.197, setup 0.176, compute 450.774, gather 0.019, write 0.085, TOTAL 453.440
+Load balance: fastest rank 436.534s, slowest rank 450.774s, slowest/fastest = 1.033
+All 81306 scores written to out\output_twitter_P16.txt

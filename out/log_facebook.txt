@@ -1,0 +1,180 @@
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 1
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.045, broadcast 0.005, setup 0.003, compute 6.950, gather 0.001, write 0.002, TOTAL 7.007
+Load balance: fastest rank 6.950s, slowest rank 6.950s, slowest/fastest = 1.000
+All 4039 scores written to out\output_facebook_P1.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 1
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.049, broadcast 0.004, setup 0.003, compute 6.843, gather 0.001, write 0.002, TOTAL 6.902
+Load balance: fastest rank 6.843s, slowest rank 6.843s, slowest/fastest = 1.000
+All 4039 scores written to out\output_facebook_P1.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 1
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.048, broadcast 0.004, setup 0.003, compute 6.880, gather 0.001, write 0.002, TOTAL 6.938
+Load balance: fastest rank 6.880s, slowest rank 6.880s, slowest/fastest = 1.000
+All 4039 scores written to out\output_facebook_P1.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 2
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.051, broadcast 0.006, setup 0.004, compute 3.630, gather 0.001, write 0.004, TOTAL 3.695
+Load balance: fastest rank 3.581s, slowest rank 3.630s, slowest/fastest = 1.014
+All 4039 scores written to out\output_facebook_P2.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 2
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.050, broadcast 0.006, setup 0.004, compute 3.627, gather 0.001, write 0.491, TOTAL 4.179
+Load balance: fastest rank 3.574s, slowest rank 3.627s, slowest/fastest = 1.015
+All 4039 scores written to out\output_facebook_P2.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 2
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.047, broadcast 0.005, setup 0.004, compute 3.673, gather 0.001, write 0.003, TOTAL 3.733
+Load balance: fastest rank 3.615s, slowest rank 3.673s, slowest/fastest = 1.016
+All 4039 scores written to out\output_facebook_P2.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 4
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.049, broadcast 0.007, setup 0.005, compute 1.903, gather 0.001, write 0.003, TOTAL 1.968
+Load balance: fastest rank 1.837s, slowest rank 1.903s, slowest/fastest = 1.036
+All 4039 scores written to out\output_facebook_P4.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 4
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.051, broadcast 0.006, setup 0.005, compute 1.965, gather 0.001, write 0.245, TOTAL 2.273
+Load balance: fastest rank 1.890s, slowest rank 1.965s, slowest/fastest = 1.040
+All 4039 scores written to out\output_facebook_P4.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 4
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.046, broadcast 0.007, setup 0.005, compute 1.896, gather 0.001, write 0.003, TOTAL 1.957
+Load balance: fastest rank 1.845s, slowest rank 1.896s, slowest/fastest = 1.028
+All 4039 scores written to out\output_facebook_P4.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 8
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.046, broadcast 0.009, setup 0.006, compute 1.204, gather 0.001, write 0.003, TOTAL 1.270
+Load balance: fastest rank 1.111s, slowest rank 1.204s, slowest/fastest = 1.083
+All 4039 scores written to out\output_facebook_P8.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 8
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.049, broadcast 0.009, setup 0.008, compute 1.193, gather 0.001, write 0.003, TOTAL 1.262
+Load balance: fastest rank 1.115s, slowest rank 1.193s, slowest/fastest = 1.070
+All 4039 scores written to out\output_facebook_P8.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 8
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.047, broadcast 0.009, setup 0.007, compute 1.175, gather 0.001, write 0.003, TOTAL 1.242
+Load balance: fastest rank 1.137s, slowest rank 1.175s, slowest/fastest = 1.034
+All 4039 scores written to out\output_facebook_P8.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 16
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.046, broadcast 0.014, setup 0.010, compute 1.088, gather 0.015, write 0.005, TOTAL 1.178
+Load balance: fastest rank 0.988s, slowest rank 1.088s, slowest/fastest = 1.102
+All 4039 scores written to out\output_facebook_P16.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 16
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.063, broadcast 0.017, setup 0.013, compute 1.044, gather 0.004, write 0.007, TOTAL 1.148
+Load balance: fastest rank 0.972s, slowest rank 1.044s, slowest/fastest = 1.075
+All 4039 scores written to out\output_facebook_P16.txt
+Loaded .\facebook_combined.txt: n = 4039, edges = 88234, P = 16
+SNAP check: 4039 nodes (SNAP 4039), 88234 edges + 0 self-loops (SNAP 88234) -> OK
+Top 5 nodes by closeness centrality:
+  1. node 107  closeness = 0.459699
+  2. node 58  closeness = 0.397402
+  3. node 428  closeness = 0.394837
+  4. node 563  closeness = 0.393913
+  5. node 1684  closeness = 0.393606
+Average closeness over all 4039 nodes = 0.276168
+Timing (seconds): load 0.049, broadcast 0.013, setup 0.010, compute 1.049, gather 0.022, write 0.004, TOTAL 1.148
+Load balance: fastest rank 0.985s, slowest rank 1.049s, slowest/fastest = 1.066
+All 4039 scores written to out\output_facebook_P16.txt
