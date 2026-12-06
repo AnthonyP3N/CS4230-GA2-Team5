@@ -7,7 +7,8 @@ CS 4230 Social Computing, Group Assignment 2. Team: Parth, Daniel, Anthony, Joma
     closeness_mpi.py            the program: mpi4py + Python standard library only (no NetworkX)
     run_experiments.py          runs the timing study (P = 1, 2, 4, 8, 16) and prints speedup, efficiency and cost
     make_plots.py               draws the graphs in our slides from results/results_final.csv
-    results/results_final.csv   the measured timings shown in our slides
+    results/results_final.csv   run 1: the measured timings shown in our slides
+    results/results_run2.csv    run 2: the same study repeated, to check the results hold up
     Performance Results.xlsx    times, speedup, efficiency and cost for both datasets (formulas and charts)
     __pycache__/                compiled closeness_mpi.py
 
@@ -43,6 +44,19 @@ MPI.Wtime() time of each phase and the load balance.
 
 `run_experiments.py` adds every run to `results.csv` and `out/`, so start from an empty folder
 for a fresh study. `python make_plots.py results.csv` draws the graphs from your own runs.
+
+## Our two runs
+
+Both runs used the same code, settings and PC (Ryzen 7 9700X, 8 cores / 16 threads):
+
+- **Run 1** (December 6, early morning, PC otherwise idle): `results/results_final.csv`.
+  Every number in our slides, spreadsheet and graphs comes from this run.
+- **Run 2** (December 6, late morning to early afternoon): the full study repeated to check for any
+  drop-off. Times were 3–10 % slower (the PC was in use during this run), but the scaling held:
+  at P = 16 the speedup was 6.04× for Facebook (run 1: 6.02×) and 5.48× for Twitter (run 1: 5.74×).
+  The closeness scores, top 5 and averages are the same.
+
+`python make_plots.py results/results_run2.csv` draws run 2's graphs.
 
 ## Compile
 
